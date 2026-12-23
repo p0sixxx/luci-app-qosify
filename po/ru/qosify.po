@@ -1,0 +1,2106 @@
+# Russian translations for luci-app-qosify.
+# Based on the OpenWrt LuCI Russian catalog.
+msgid ""
+msgstr ""
+"Project-Id-Version: luci-app-qosify\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Language-Team: Russian <https://hosted.weblate.org/projects/openwrt/luciapplicationsqosify/ru/>\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Last-Translator: p0sixxx\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
+
+#: qosify-luci.sh:2471
+msgid "\"%s\" is not a value qosify accepts for %s."
+msgstr "\"%s\" не является значением, которое qosify принимает для %s."
+
+#: qosify-luci.sh:1546
+msgid "%d class and alias sections — qosify has %d class slots, so %s and the rules using them are dropped"
+msgstr "Разделов class и alias — %d; у qosify %d слотов классов, поэтому %s и использующие их правила отбрасываются"
+
+#: qosify-luci.sh:3092
+msgid "%d entries"
+msgstr "Записи: %d"
+
+#: qosify-luci.sh:3094
+msgid "%d entries, scroll for more"
+msgstr "Записи: %d, прокрутите для просмотра остальных"
+
+#: qosify-luci.sh:2126 qosify-luci.sh:6521
+msgid "%d interface"
+msgid_plural "%d interfaces"
+msgstr[0] "%d интерфейс"
+msgstr[1] "%d интерфейса"
+msgstr[2] "%d интерфейсов"
+
+#: qosify-luci.sh:3184
+msgid "%d min"
+msgstr "%d мин"
+
+#: qosify-luci.sh:1837 qosify-luci.sh:6520
+msgid "%d of %d loaded"
+msgstr "Загружено %d из %d"
+
+#: qosify-luci.sh:2176 qosify-luci.sh:2663
+msgid "%d rule"
+msgid_plural "%d rules"
+msgstr[0] "%d правило"
+msgstr[1] "%d правила"
+msgstr[2] "%d правил"
+
+#: qosify-luci.sh:2169 qosify-luci.sh:2659
+msgid "%d section"
+msgid_plural "%d sections"
+msgstr[0] "%d раздел"
+msgstr[1] "%d раздела"
+msgstr[2] "%d разделов"
+
+#: qosify-luci.sh:3478
+msgid "%dm %ds ago"
+msgstr "%d мин %d с назад"
+
+#: qosify-luci.sh:3478
+msgid "%ds ago"
+msgstr "%d с назад"
+
+#: qosify-luci.sh:1317
+msgid "%s \"%s\" is not a tc rate — tc refuses the qdisc, so nothing is shaped although qosify reports the section active"
+msgstr "%s \"%s\" не является скоростью tc — tc отклоняет qdisc, поэтому ничего не шейпится, хотя qosify считает раздел активным"
+
+#: qosify-luci.sh:1321 qosify-luci.sh:1324
+msgid "%s \"%s\" is not a whole number from %d to %d — tc refuses the qdisc"
+msgstr "%s «%s» не является целым числом от %d до %d — tc отклоняет qdisc"
+
+#: qosify-luci.sh:883
+msgid "%s %s exited with code %d"
+msgstr "Команда %s %s завершилась с кодом %d"
+
+#: qosify-luci.sh:1911
+msgid "%s (current)"
+msgstr "%s (текущий)"
+
+#: qosify-luci.sh:1929
+msgid "%s (from bandwidth)"
+msgstr "%s (из полосы пропускания)"
+
+#: qosify-luci.sh:2890
+msgid "%s already exists."
+msgstr "Файл %s уже существует."
+
+#: qosify-luci.sh:4500
+msgid "%s and %s are replaced with the templates shipped by the qosify package, and shaping is left disabled. Only %s is loaded afterwards; other rules files stay on disk, not active."
+msgstr "Файлы %s и %s будут заменены шаблонами из пакета qosify, а шейпинг останется отключённым. После этого будет загружаться только %s. Другие файлы правил останутся на диске неактивными."
+
+#: qosify-luci.sh:4125 qosify-luci.sh:4158
+msgid "%s came back empty although it is %d bytes on disk — refusing to overwrite it"
+msgstr "%s вернулся пустым, хотя на диске %d байт — отказываюсь перезаписывать"
+
+#: qosify-luci.sh:4391 qosify-luci.sh:4453
+msgid "%s cannot be made the active rule set: use only letters, digits, space and . _ + - in the file name."
+msgstr "Не удалось назначить %s активным набором правил: используйте в имени файла только латинские буквы, цифры, пробел и символы . _ + -."
+
+#: qosify-luci.sh:4414
+msgid "%s changed again on disk. Review the file and try saving again."
+msgstr "Файл %s снова изменился на диске. Проверьте файл и повторите сохранение."
+
+#: qosify-luci.sh:4776
+msgid "%s changed on disk — your unsaved edits are still in the editor."
+msgstr "%s изменён на диске — ваши несохранённые правки остаются в редакторе."
+
+#: qosify-luci.sh:4168
+msgid "%s could not be checked for changes: %s"
+msgstr "Не удалось проверить %s на наличие изменений: %s"
+
+#: qosify-luci.sh:4055
+msgid "%s could not be loaded, so quick settings cannot be saved over it. Fix it on the Config tab or reload the page."
+msgstr "Не удалось загрузить %s, поэтому сохранить быстрые настройки поверх него невозможно. Исправьте файл на вкладке «Конфигурация» или обновите страницу."
+
+#: qosify-luci.sh:4674
+msgid "%s could not be read — the editor is left empty and will not be saved over it."
+msgstr "%s не удалось прочитать — редактор оставлен пустым, и сохранение поверх него выполнено не будет."
+
+#: qosify-luci.sh:4353
+msgid "%s could not be read. Editing is disabled."
+msgstr "Не удалось прочитать %s. Редактирование недоступно."
+
+#: qosify-luci.sh:2619
+msgid "%s deleted."
+msgstr "Файл %s удалён."
+
+#: qosify-luci.sh:716
+msgid "%s failed its CRC check."
+msgstr "Файл %s не прошёл проверку CRC."
+
+#: qosify-luci.sh:4163 qosify-luci.sh:4406
+msgid "%s has changed since this editor was loaded. Saving now discards those changes."
+msgstr "%s изменён с момента загрузки этого редактора. Сохранение сейчас отбросит эти изменения."
+
+#: qosify-luci.sh:4109
+msgid "%s has changed since this page was loaded. Saving now sets every quick setting back to what the form shows."
+msgstr "Файл %s изменился после загрузки страницы. При сохранении все быстрые настройки будут заменены значениями, показанными в форме."
+
+#: qosify-luci.sh:4395
+msgid "%s holds no rules, so with it active qosify treats all traffic as the default class. Save it anyway?"
+msgstr "Файл %s не содержит правил. Если сделать его активным, qosify будет относить весь трафик к классу по умолчанию. Всё равно сохранить?"
+
+#: qosify-luci.sh:1431
+msgid "%s is a list in this section — edit %s directly"
+msgstr "%s является списком в этой секции — редактируйте %s напрямую"
+
+#: qosify-luci.sh:4613
+msgid "%s is a reserved name."
+msgstr "Имя %s зарезервировано."
+
+#: qosify-luci.sh:2599
+msgid "%s is deleted from the router and cannot be restored. Download it first if you need a copy."
+msgstr "Файл %s будет удалён с роутера без возможности восстановления. Скачайте его заранее, если нужна копия."
+
+#: qosify-luci.sh:708
+msgid "%s is encrypted."
+msgstr "Файл %s зашифрован."
+
+#: qosify-luci.sh:1420
+msgid "%s is in the file more than once — edit %s directly"
+msgstr "%s встречается в файле несколько раз — отредактируйте %s напрямую"
+
+#: qosify-luci.sh:2788
+msgid "%s is in the ZIP more than once."
+msgstr "Файл %s встречается в ZIP несколько раз."
+
+#: qosify-luci.sh:710
+msgid "%s is larger than %d bytes."
+msgstr "Размер файла %s превышает %d байт."
+
+#: qosify-luci.sh:4450
+msgid "%s is no longer on the router."
+msgstr "Файл %s больше не существует на роутере."
+
+#: qosify-luci.sh:1437
+msgid "%s is not one plain statement in this section — edit %s directly"
+msgstr "%s не является одной простой инструкцией в этом разделе — отредактируйте %s напрямую"
+
+#: qosify-luci.sh:4359
+msgid "%s is not the active rule set, so qosify skips it. Save & Apply with the box ticked to switch to it."
+msgstr "Файл %s не является активным набором правил, поэтому qosify пропускает его. Установите флажок и нажмите «Сохранить и применить», чтобы переключиться на него."
+
+#: qosify-luci.sh:2588
+msgid "%s is now the active rule set."
+msgstr "Файл %s теперь является активным набором правил."
+
+#: qosify-luci.sh:1338
+msgid "%s is set to \"%s\" — qosify converts it with atoi(), so anything but a non-zero number means off"
+msgstr "%s установлено в \\\"%s\\\" — qosify преобразует его через atoi(), поэтому всё, кроме ненулевого числа, означает «выключено»"
+
+#: qosify-luci.sh:2648
+msgid "%s is the active rules file"
+msgstr "%s — активный файл правил"
+
+#: qosify-luci.sh:2652
+msgid "%s is the base set and cannot be deleted"
+msgstr "%s — базовый набор правил, его нельзя удалить"
+
+#: qosify-luci.sh:3502
+msgid "%s now"
+msgstr "%s сейчас"
+
+#: qosify-luci.sh:2820
+msgid "%s restored, qosify reloaded."
+msgstr "Файл %s восстановлен, qosify перезагружен."
+
+#: qosify-luci.sh:2820
+msgid "%s restored."
+msgstr "Файл %s восстановлен."
+
+#: qosify-luci.sh:4422
+msgid "%s saved. It is not the active rule set, so qosify was not reloaded."
+msgstr "Файл %s сохранён. Это неактивный набор правил, поэтому qosify не перезагружался."
+
+#: qosify-luci.sh:2711 qosify-luci.sh:2902
+msgid "%s uploaded, qosify reloaded."
+msgstr "%s загружен, qosify перезапущен."
+
+#: qosify-luci.sh:2711 qosify-luci.sh:2902
+msgid "%s uploaded."
+msgstr "Файл %s загружен."
+
+#: qosify-luci.sh:2902
+msgid "%s uploaded. It is not active yet: use Make active to load it."
+msgstr "Файл %s загружен. Чтобы активировать его, нажмите «Сделать активным»."
+
+#: qosify-luci.sh:709
+msgid "%s uses an unsupported compression method."
+msgstr "Файл %s использует неподдерживаемый метод сжатия."
+
+#: qosify-luci.sh:2621
+msgid "%s was deleted, but qosify could not apply it: %s"
+msgstr "Файл %s удалён, но qosify не смог применить изменение: %s"
+
+#: qosify-luci.sh:4519
+msgid "%s was not written: %s"
+msgstr "%s не был записан: %s"
+
+#: qosify-luci.sh:4522
+msgid "%s was reset but %s was not written: %s"
+msgstr "%s был сброшен, но %s не был записан: %s"
+
+#: qosify-luci.sh:2760
+msgid "%s was saved but the rest was not, and qosify was not reloaded: %s"
+msgstr "Файл %s сохранён, остальные файлы сохранить не удалось, qosify не перезагружался: %s"
+
+#: qosify-luci.sh:2590 qosify-luci.sh:2621 qosify-luci.sh:2760 qosify-luci.sh:2905 qosify-luci.sh:4147 qosify-luci.sh:4222 qosify-luci.sh:4431
+msgid "%s was saved, but qosify could not apply it: %s"
+msgstr "Файл %s сохранён, но qosify не смог применить правила: %s"
+
+#: qosify-luci.sh:4247
+msgid "%s, applied (QoS disabled)."
+msgstr "%s применено (QoS отключён)."
+
+#: qosify-luci.sh:4252
+msgid "%s, applied — qosify did not answer on ubus, so shaping could not be checked."
+msgstr "%s, применено — qosify не ответил через ubus, поэтому шейпинг не удалось проверить."
+
+#: qosify-luci.sh:4249
+msgid "%s, applied."
+msgstr "%s применено."
+
+#: qosify-luci.sh:1553
+msgid "%s: \"%s\" is refused by uci or cannot be checked — use config, option or list, names of letters, digits and _ not shared by two section types, and one plain or fully quoted value with no backslash"
+msgstr "%s: uci отклонил «%s» или проверить его не удалось — используйте config, option или list, имена из букв, цифр и _, уникальные для типов секций, а также одно простое или полностью заключённое в кавычки значение без обратной косой черты"
+
+#: qosify-luci.sh:2792 qosify-luci.sh:2794
+msgid "%s: %s"
+msgstr "%s: %s"
+
+#: qosify-luci.sh:1571
+msgid "%s: %s \"%s\" is not a class, codepoint or 0-63 — qosify ignores it"
+msgstr "%s: %s \"%s\" не является классом, кодовой точкой или значением 0–63 — qosify игнорирует это"
+
+#: qosify-luci.sh:1568
+msgid "%s: %s \"%s\" is not a class, codepoint or 0-63 — qosify rejects the whole config and interface changes are not applied"
+msgstr "%s: %s \"%s\" не является классом, кодовой точкой или значением 0–63 — qosify отклоняет всю конфигурацию, изменения интерфейса не применяются"
+
+#: qosify-luci.sh:1581
+msgid "%s: %s \"%s\" is not a class, codepoint or 0-63 — qosify turns off dscp_prio and dscp_bulk detection for this class"
+msgstr "%s: %s «%s» не является именем класса, кодовой точкой или числом от 0 до 63 — qosify отключает определение dscp_prio и dscp_bulk для этого класса"
+
+#: qosify-luci.sh:1578
+msgid "%s: %s \"%s\" is not a codepoint or 0-63 — qosify drops this class and the rules using it"
+msgstr "%s: %s \"%s\" не является кодовой точкой или значением 0–63 — qosify отбрасывает этот класс и правила, которые его используют"
+
+#: qosify-luci.sh:1557
+msgid "%s: %s \"%s\" is not a whole number — qosify.init passes it through atoll(), which keeps only the leading digits"
+msgstr "%s: %s \"%s\" не является целым числом — qosify.init передаёт его через atoll(), который сохраняет только ведущие цифры"
+
+#: qosify-luci.sh:1572
+msgid "%s: %s \"%s\" marks nothing — in qosify only a class name here marks the traffic no rule matches"
+msgstr "%s: %s «%s» не маркирует трафик — в qosify только имя класса здесь позволяет маркировать трафик, не соответствующий ни одному правилу"
+
+#: qosify-luci.sh:1559
+msgid "%s: %s %s is not from 0 to %d — qosify cuts it to a different value or ignores it"
+msgstr "%s: %s %s не входит в диапазон от 0 до %d — qosify изменяет значение при преобразовании или игнорирует его"
+
+#: qosify-luci.sh:1585
+msgid "%s: %s is set without %s — qosify then leaves matching packets unmarked"
+msgstr "%s: параметр %s задан без %s — qosify оставляет соответствующие пакеты без метки"
+
+#: qosify-luci.sh:1563
+msgid "%s: %s may only contain letters, digits, spaces, dots, underscores and hyphens — qosify 143d71d (snapshots) drops it otherwise, and 24.10 and 25.12 paste it into a tc command run with sh -c as root"
+msgstr "%s: в %s разрешены только латинские буквы, цифры, пробелы, точки, подчёркивания и дефисы. Сборка qosify 143d71d отклоняет остальные символы. Штатная сборка 1501e09 в OpenWrt 24.10 и 25.12 передаёт значение в команду tc через sh -c от имени root."
+
+#: qosify-luci.sh:3948
+msgid "%s: multiqueue is set, but %s has one queue, so qosify uses plain cake"
+msgstr "%s: multiqueue включён, но у %s одна очередь, поэтому qosify использует обычный cake"
+
+#: qosify-luci.sh:1558
+msgid "%s: timeout %s is above %d — the timer in qosify overflows and the daemon can hang"
+msgstr "%s: timeout %s превышает %d — таймер qosify переполняется, и демон может зависнуть"
+
+#: qosify-luci.sh:2345
+msgid "(alias)"
+msgstr "(псевдоним)"
+
+#: qosify-luci.sh:2530
+msgid "(over file)"
+msgstr "(переопределено файлом)"
+
+#: qosify-luci.sh:866
+msgid "(this qosify build does not honour the +)"
+msgstr "(эта сборка qosify не учитывает +)"
+
+#: qosify-luci.sh:1514
+msgid "(this qosify build has no NQB)"
+msgstr "(в этой сборке qosify нет NQB)"
+
+#: qosify-luci.sh:3456
+msgid "-%dm"
+msgstr "−%d мин"
+
+#: qosify-luci.sh:3456
+msgid "-%ds"
+msgstr "−%d с"
+
+#: qosify-luci.sh:3184
+msgid "1 min"
+msgstr "1 мин"
+
+#: qosify-luci.sh:4608
+msgid "A config defaults section already exists."
+msgstr "Секция defaults конфигурации уже существует."
+
+#: qosify-luci.sh:4606
+msgid "A section name may only contain letters, digits and underscores."
+msgstr "Имя секции может содержать только буквы, цифры и знаки подчёркивания."
+
+#: qosify-luci.sh:2665
+msgid "Actions"
+msgstr "Действия"
+
+#: qosify-luci.sh:1863 qosify-luci.sh:6525
+msgid "active"
+msgstr "активен"
+
+#: qosify-luci.sh:2100 qosify-luci.sh:2175 qosify-luci.sh:2648 qosify-luci.sh:2662
+msgid "Active"
+msgstr "Активно"
+
+#: qosify-luci.sh:1836 qosify-luci.sh:6519
+msgid "Active rule set"
+msgstr "Активный набор правил"
+
+#: qosify-luci.sh:2190 qosify-luci.sh:2404 qosify-luci.sh:2455
+msgid "Add"
+msgstr "Добавить"
+
+#: qosify-luci.sh:2483
+msgid "Add failed: %s"
+msgstr "Не удалось добавить: %s"
+
+#: qosify-luci.sh:2457
+msgid "Added to the running qosify at once and not saved: a qosify restart drops it. A port or dns entry expires after its timeout (the defaults timeout when left empty); an address stays at least 300 s longer, and as long as it has traffic. One on a match from the rules file overrides that rule, and once the rules are loaded again it stays until you remove it."
+msgstr "Сразу добавляется в работающий qosify без сохранения на диск: перезапуск qosify удаляет такую запись. Запись порта или dns действует до истечения своего таймаута (если поле пустое, используется таймаут из defaults). Запись адреса сохраняется минимум на 300 с дольше и пока есть трафик. Динамическая запись переопределяет совпадающее правило из файла, а после повторной загрузки правил остаётся до ручного удаления."
+
+#: qosify-luci.sh:2408
+msgid "Adds a line to the editor below; Save & Apply writes it to the rules file, so it is kept."
+msgstr "«Сохранить и применить» записывает её в файл правил, поэтому она сохраняется."
+
+#: qosify-luci.sh:844
+msgid "Adds atm, noatm or ptm when overhead_type is manual"
+msgstr "Добавляет atm, noatm или ptm, когда overhead_type = manual"
+
+#: qosify-luci.sh:846
+msgid "Adds ether-vlan once per level (1 or 2)"
+msgstr "Добавляет ether-vlan по одному разу на уровень (1 или 2)"
+
+#: qosify-luci.sh:845
+msgid "Adds mpu <bytes>"
+msgstr "Добавляет mpu <bytes>"
+
+#: qosify-luci.sh:843
+msgid "Adds overhead <bytes> when overhead_type is manual"
+msgstr "Добавляет overhead <bytes>, когда overhead_type = manual"
+
+#: qosify-luci.sh:1759
+msgid "Advanced"
+msgstr "Дополнительно"
+
+#: qosify-luci.sh:2851
+msgid "All five extra rules slots (01 to 05) are in use. Delete a file first."
+msgstr "Все пять дополнительных слотов правил (от 01 до 05) заняты. Сначала удалите один из файлов."
+
+#: qosify-luci.sh:743
+msgid "An entry could not be unpacked."
+msgstr "Не удалось распаковать элемент архива."
+
+#: qosify-luci.sh:736
+msgid "An entry is larger than the ZIP says."
+msgstr "Размер элемента превышает указанный в ZIP."
+
+#: qosify-luci.sh:1955
+msgid "Automatic download rate"
+msgstr "Автоматическая скорость загрузки"
+
+#: qosify-luci.sh:1832 qosify-luci.sh:6515
+msgid "Autostart"
+msgstr "Автозапуск"
+
+#: qosify-luci.sh:2157
+msgid "Autostart is off. Click to enable it."
+msgstr "Автозапуск отключён. Нажмите, чтобы включить его."
+
+#: qosify-luci.sh:2157
+msgid "Autostart is on. Click to disable it."
+msgstr "Автозапуск включён. Нажмите, чтобы отключить его."
+
+#: qosify-luci.sh:2152
+msgid "Autostart state unknown — rpcd did not answer"
+msgstr "Состояние автозапуска неизвестно — rpcd не ответил"
+
+#: qosify-luci.sh:2127 qosify-luci.sh:6516
+msgid "Available"
+msgstr "Доступно"
+
+#: qosify-luci.sh:2963
+msgid "Backup failed: %s"
+msgstr "Не удалось создать резервную копию: %s"
+
+#: qosify-luci.sh:834
+msgid "Bandwidth for both directions, where bandwidth_up or bandwidth_down is not set"
+msgstr "Полоса пропускания для обоих направлений, если bandwidth_up или bandwidth_down не заданы"
+
+#: qosify-luci.sh:4069
+msgid "bandwidth_down does not look like a tc rate (100mbit, 12MBps; leave empty for unlimited) — passing it through anyway"
+msgstr "bandwidth_down не похож на значение скорости tc (100mbit, 12MBps; оставьте пустым для неограниченной) — всё равно передаём без изменений"
+
+#: qosify-luci.sh:4068
+msgid "bandwidth_up does not look like a tc rate (100mbit, 12MBps; leave empty for unlimited) — passing it through anyway"
+msgstr "bandwidth_up не похож на значение скорости tc (100mbit, 12MBps; оставьте пустым для неограниченной) — всё равно передаём без изменений"
+
+#: qosify-luci.sh:1945
+msgid "Basic"
+msgstr "Основные"
+
+#: qosify-luci.sh:1242 qosify-luci.sh:1251 qosify-luci.sh:2792
+msgid "Binary content rejected"
+msgstr "Двоичное содержимое отклонено"
+
+#: qosify-luci.sh:3773 qosify-luci.sh:3844
+msgid "Bytes"
+msgstr "Байты"
+
+#: qosify-luci.sh:837
+msgid "CAKE diffserv mode"
+msgstr "Режим diffserv CAKE"
+
+#: qosify-luci.sh:848
+msgid "CAKE egress options"
+msgstr "Параметры CAKE для исходящего трафика"
+
+#: qosify-luci.sh:1968
+msgid "CAKE egress options, space separated."
+msgstr "Параметры CAKE для исходящего трафика, разделённые пробелами."
+
+#: qosify-luci.sh:847
+msgid "CAKE ingress options"
+msgstr "Параметры CAKE для входящего трафика"
+
+#: qosify-luci.sh:1967
+msgid "CAKE ingress options, space separated."
+msgstr "Параметры CAKE для входящего трафика, разделённые пробелами."
+
+#: qosify-luci.sh:849
+msgid "CAKE options for ingress + egress"
+msgstr "Параметры CAKE для входящего + исходящего трафика"
+
+#: qosify-luci.sh:842
+msgid "CAKE overhead keyword added to options; manual uses overhead and overhead_encap"
+msgstr "Профиль накладных расходов CAKE. Для manual используются параметры overhead и overhead_encap."
+
+#: qosify-luci.sh:1960
+msgid "CAKE overhead keyword. Use none if unsure."
+msgstr "Профиль накладных расходов CAKE. Если не уверены, выберите none."
+
+#: qosify-luci.sh:3815
+msgid "cake_mq keeps its tin counters per queue and qosify-status prints only the total."
+msgstr "cake_mq ведёт счётчики tin отдельно для каждой очереди, а qosify-status выводит только общий итог."
+
+#: qosify-luci.sh:1700 qosify-luci.sh:2868
+msgid "Cancel"
+msgstr "Отмена"
+
+#: qosify-luci.sh:1513
+msgid "Capital letters in the dns pattern on line %s — qosify drops such a pattern on every second reload, so write it in lower case"
+msgstr "Прописные буквы в шаблоне dns в строке %s — qosify удаляет такой шаблон при каждой второй перезагрузке, поэтому используйте строчные буквы"
+
+#: qosify-luci.sh:2567
+msgid "Check Devices"
+msgstr "Проверить устройства"
+
+#: qosify-luci.sh:1885 qosify-luci.sh:3554 qosify-luci.sh:3790
+msgid "Class"
+msgstr "Класс"
+
+#: qosify-luci.sh:2350
+msgid "Classes"
+msgstr "Классы"
+
+#: qosify-luci.sh:4037
+msgid "Cleanup exited with code %d"
+msgstr "Очистка завершилась с кодом %d"
+
+#: qosify-luci.sh:3283 qosify-luci.sh:3577
+msgid "Collecting data..."
+msgstr "Сбор данных..."
+
+#: qosify-luci.sh:1969
+msgid "Common CAKE options"
+msgstr "Общие параметры CAKE"
+
+#: qosify-luci.sh:1754
+msgid "Config"
+msgstr "Конфигурация"
+
+#: qosify-luci.sh:2550
+msgid "Config and rules files"
+msgstr "Файлы конфигурации и правил"
+
+#: qosify-luci.sh:2246
+msgid "config device takes the same options, with name set to a netdev. nat defaults to 1 for interfaces and 0 for devices."
+msgstr "config device принимает те же параметры, но name задаётся как netdev. nat по умолчанию равен 1 для интерфейсов и 0 для устройств."
+
+#: qosify-luci.sh:2260
+msgid "Config editor"
+msgstr "Редактор конфигурации"
+
+#: qosify-luci.sh:4210
+msgid "Config saved"
+msgstr "Конфигурация сохранена"
+
+#: qosify-luci.sh:1702
+msgid "Continue"
+msgstr "Продолжить"
+
+#: qosify-luci.sh:2621
+msgid "Could not delete %s: %s"
+msgstr "Не удалось удалить %s: %s"
+
+#: qosify-luci.sh:1003 qosify-luci.sh:2946 qosify-luci.sh:2953
+msgid "Could not read %s. Try downloading again."
+msgstr "Не удалось прочитать %s. Повторите скачивание."
+
+#: qosify-luci.sh:2927
+msgid "Could not read %s: %s"
+msgstr "Не удалось прочитать %s: %s"
+
+#: qosify-luci.sh:4432
+msgid "Could not save %s: %s"
+msgstr "Не удалось сохранить %s: %s"
+
+#: qosify-luci.sh:2590
+msgid "Could not switch rule set: %s"
+msgstr "Не удалось переключить набор правил: %s"
+
+#: qosify-luci.sh:4459
+msgid "Could not update %s."
+msgstr "Не удалось обновить %s."
+
+#: qosify-luci.sh:4415
+msgid "Could not write %s."
+msgstr "Не удалось записать %s."
+
+#: qosify-luci.sh:1027
+msgid "Could not write %s. The file may have changed on disk."
+msgstr "Не удалось записать %s. Возможно, файл изменился на диске."
+
+#: qosify-luci.sh:1757 qosify-luci.sh:1884
+msgid "Counters"
+msgstr "Счётчики"
+
+#: qosify-luci.sh:3589
+msgid "Counters reset."
+msgstr "Счётчики сброшены."
+
+#: qosify-luci.sh:819
+msgid "Default DSCP value for TCP packets"
+msgstr "Значение DSCP по умолчанию для пакетов TCP"
+
+#: qosify-luci.sh:820
+msgid "Default DSCP value for UDP packets"
+msgstr "Значение DSCP по умолчанию для пакетов UDP"
+
+#: qosify-luci.sh:818
+msgid "Default timeout for dynamically added entries"
+msgstr "Тайм-аут по умолчанию для динамически добавляемых записей"
+
+#: qosify-luci.sh:2256 qosify-luci.sh:2570
+msgid "Defaults"
+msgstr "Значения по умолчанию"
+
+#: qosify-luci.sh:2256
+msgid "Defaults qosify applies when a key is absent — interface: mode diffserv4, ingress 1, egress 1, nat 1, host_isolate 1, autorate_ingress 0, multiqueue 0. device: identical except nat 0. defaults: timeout 3600, dscp_default_tcp/udp unset (traffic no rule matches keeps its mark; only a class name here marks it), dscp_prio/dscp_bulk/dscp_icmp unset, bulk_trigger_pps/bulk_trigger_timeout/prio_max_avg_pkt_len 0 (disabled)."
+msgstr "Значения по умолчанию при отсутствии параметров в qosify — interface: mode diffserv4, ingress 1, egress 1, nat 1, host_isolate 1, autorate_ingress 0, multiqueue 0. device: те же значения, кроме nat 0. defaults: timeout 3600, dscp_default_tcp/udp не заданы (трафик, не соответствующий ни одному правилу, сохраняет свою метку; только имя класса здесь позволяет маркировать его), dscp_prio/dscp_bulk/dscp_icmp не заданы, bulk_trigger_pps/bulk_trigger_timeout/prio_max_avg_pkt_len 0 (отключены)."
+
+#: qosify-luci.sh:3844
+msgid "Delay"
+msgstr "Задержка"
+
+#: qosify-luci.sh:3514
+msgid "Delay now"
+msgstr "Текущая задержка"
+
+#: qosify-luci.sh:2600 qosify-luci.sh:2652
+msgid "Delete"
+msgstr "Удалить"
+
+#: qosify-luci.sh:2652
+msgid "Delete %s"
+msgstr "Удалить %s"
+
+#: qosify-luci.sh:2598
+msgid "Delete rules file"
+msgstr "Удалить файл правил"
+
+#: qosify-luci.sh:2604
+msgid "Deleting"
+msgstr "Удаление"
+
+#: qosify-luci.sh:2604
+msgid "Deleting %s and reloading qosify..."
+msgstr "Удаление %s и перезагрузка qosify..."
+
+#: qosify-luci.sh:1864 qosify-luci.sh:1947 qosify-luci.sh:6526
+msgid "Device"
+msgstr "Устройство"
+
+#: qosify-luci.sh:1861 qosify-luci.sh:6524
+msgid "Device %s"
+msgstr "Устройство %s"
+
+#: qosify-luci.sh:4010
+msgid "Device check done."
+msgstr "Проверка устройств завершена."
+
+#: qosify-luci.sh:4013
+msgid "Device check failed: %s"
+msgstr "Проверка устройств не удалась: %s"
+
+#: qosify-luci.sh:2158
+msgid "Disable autostart"
+msgstr "Отключить автозапуск"
+
+#: qosify-luci.sh:2103 qosify-luci.sh:2125 qosify-luci.sh:6515
+msgid "Disabled"
+msgstr "Отключено"
+
+#: qosify-luci.sh:1341
+msgid "disabled is set to \"%s\" — config_get_bool does not recognise that, so the section stays enabled"
+msgstr "disabled установлено в \"%s\" — config_get_bool не распознаёт это, поэтому секция остаётся включённой"
+
+#: qosify-luci.sh:4480 qosify-luci.sh:4490
+msgid "Discard the unsaved changes to %s?"
+msgstr "Отменить несохранённые изменения в %s?"
+
+#: qosify-luci.sh:2990 qosify-luci.sh:3194
+msgid "DNS cache"
+msgstr "Кэш DNS"
+
+#: qosify-luci.sh:3895
+msgid "DNS cache hit rate"
+msgstr "Доля попаданий в кэш DNS"
+
+#: qosify-luci.sh:1883
+msgid "DNS cache: %d hits, %d misses"
+msgstr "Кэш DNS: %d попаданий, %d промахов"
+
+#: qosify-luci.sh:3150 qosify-luci.sh:3918
+msgid "DNS Entries"
+msgstr "Записи DNS"
+
+#: qosify-luci.sh:3089
+msgid "DNS Entries (%d of %d)"
+msgstr "Записи DNS (%d из %d)"
+
+#: qosify-luci.sh:3089
+msgid "DNS Entries (%d)"
+msgstr "Записи DNS (%d)"
+
+#: qosify-luci.sh:833
+msgid "Downlink bandwidth (same format as tc)"
+msgstr "Полоса пропускания нисходящего канала (тот же формат, что и в tc)"
+
+#: qosify-luci.sh:1949
+msgid "Downlink bandwidth, same format as tc. Set just below line speed."
+msgstr "Полоса пропускания нисходящего канала, тот же формат, что и в tc. Установите чуть ниже скорости линии."
+
+#: qosify-luci.sh:2929 qosify-luci.sh:3183
+msgid "Download"
+msgstr "Скачать"
+
+#: qosify-luci.sh:2922
+msgid "Download %s"
+msgstr "Скачать %s"
+
+#: qosify-luci.sh:3839
+msgid "Download (ingress)"
+msgstr "Загрузка (ingress)"
+
+#: qosify-luci.sh:2560
+msgid "Download all configs (.zip)"
+msgstr "Скачать все конфиги (.zip)"
+
+#: qosify-luci.sh:1949
+msgid "Download bandwidth"
+msgstr "Скорость загрузки"
+
+#: qosify-luci.sh:3385
+msgid "Download now"
+msgstr "Скачивание сейчас"
+
+#: qosify-luci.sh:1953
+msgid "Download shaping"
+msgstr "Шейпинг загрузки"
+
+#: qosify-luci.sh:3888
+msgid "Downloaded"
+msgstr "Скачано"
+
+#: qosify-luci.sh:3844
+msgid "Drops"
+msgstr "Отброшено"
+
+#: qosify-luci.sh:3514
+msgid "Drops, %s"
+msgstr "Отброшено, %s"
+
+#: qosify-luci.sh:3058 qosify-luci.sh:3771 qosify-luci.sh:3798
+msgid "DSCP"
+msgstr "DSCP"
+
+#: qosify-luci.sh:2255
+msgid "DSCP codepoints: CS0–CS7, AF11–AF43, EF, VA, NQB, LE, DF (NQB needs qosify from June 2026; 24.10 and 25.12 do not have it). A raw value from 0 to 63 is accepted too, and any dscp_* value may also name a class. Prefix with + to override only when the DSCP field is zero (as described from qosify c698349; 24.10 and 25.12 do not honour it)."
+msgstr "Метки DSCP: CS0–CS7, AF11–AF43, EF, VA, NQB, LE, DF. Для NQB нужен qosify от июня 2026 года или новее. Можно указать число от 0 до 63. В параметрах dscp_* также допускается имя класса. Префикс + меняет метку только при нулевом DSCP. В сборке 1501e09 из штатных репозиториев OpenWrt 24.10 и 25.12 нет поддержки NQB, а префикс + работает некорректно. Сборка 143d71d поддерживает обе функции."
+
+#: qosify-luci.sh:823
+msgid "DSCP value for bulk-marked packets"
+msgstr "Значение DSCP для пакетов, помеченных как bulk"
+
+#: qosify-luci.sh:829
+msgid "DSCP value for egress"
+msgstr "Значение DSCP для исходящего трафика"
+
+#: qosify-luci.sh:821
+msgid "DSCP value for ICMP packets"
+msgstr "Значение DSCP для пакетов ICMP"
+
+#: qosify-luci.sh:828
+msgid "DSCP value for ingress"
+msgstr "Значение DSCP для входящего трафика"
+
+#: qosify-luci.sh:827
+msgid "DSCP value for ingress and egress, where they are not set"
+msgstr "Значение DSCP для входящего и исходящего трафика, если они не заданы"
+
+#: qosify-luci.sh:822
+msgid "DSCP value for priority-marked packets"
+msgstr "Значение DSCP для пакетов, помеченных как приоритетные"
+
+#: qosify-luci.sh:2255
+msgid "DSCP values"
+msgstr "Значения DSCP"
+
+#: qosify-luci.sh:2244
+msgid "dscp_prio, dscp_bulk, prio_max_avg_pkt_len, bulk_trigger_pps and bulk_trigger_timeout do nothing in config defaults on qosify up to 143d71d — set them in config class. dscp_default_tcp and dscp_default_udp mark traffic only when they name a class."
+msgstr "В qosify до версии 143d71d параметры dscp_prio, dscp_bulk, prio_max_avg_pkt_len, bulk_trigger_pps и bulk_trigger_timeout не действуют в config defaults — задавайте их в config class. dscp_default_tcp и dscp_default_udp маркируют трафик только при указании имени класса."
+
+#: qosify-luci.sh:2515 qosify-luci.sh:3919
+msgid "dump did not answer."
+msgstr "dump не ответил."
+
+#: qosify-luci.sh:2456
+msgid "Dynamic Entries"
+msgstr "Динамические записи"
+
+#: qosify-luci.sh:1929 qosify-luci.sh:1947 qosify-luci.sh:1967 qosify-luci.sh:1968 qosify-luci.sh:1969 qosify-luci.sh:2402 qosify-luci.sh:2451 qosify-luci.sh:4547
+msgid "e.g. %s"
+msgstr "например, %s"
+
+#: qosify-luci.sh:2411
+msgid "Each line has two whitespace separated fields, match and dscp. dscp can be a raw value, a codepoint like CS0, or a class name. DNS entries are compared in the order in which they are specified, using the first matching entry."
+msgstr "Каждая строка содержит два разделённых пробелами поля: match и dscp. dscp может быть необработанным значением, кодовой точкой вроде CS0 или именем класса. Записи DNS сравниваются в порядке указания, используется первая подходящая запись."
+
+#: qosify-luci.sh:1866 qosify-luci.sh:6528
+msgid "Egress"
+msgstr "Исходящий трафик"
+
+#: qosify-luci.sh:1968
+msgid "Egress CAKE options"
+msgstr "Параметры CAKE для исходящего трафика"
+
+#: qosify-luci.sh:1227 qosify-luci.sh:2794
+msgid "Empty file"
+msgstr "Пустой файл"
+
+#: qosify-luci.sh:2158
+msgid "Enable autostart"
+msgstr "Включить автозапуск"
+
+#: qosify-luci.sh:840
+msgid "Enable CAKE automatic rate estimation for ingress"
+msgstr "Включить автоматическую оценку скорости CAKE для входящего трафика"
+
+#: qosify-luci.sh:839
+msgid "Enable CAKE host isolation"
+msgstr "Включить изоляцию хостов CAKE"
+
+#: qosify-luci.sh:838
+msgid "Enable CAKE NAT host detection via conntrack"
+msgstr "Включить определение хостов NAT в CAKE через conntrack"
+
+#: qosify-luci.sh:836
+msgid "Enable egress shaping"
+msgstr "Включить шейпинг исходящего трафика"
+
+#: qosify-luci.sh:835
+msgid "Enable ingress shaping"
+msgstr "Включить шейпинг входящего трафика"
+
+#: qosify-luci.sh:2125 qosify-luci.sh:6515
+msgid "Enabled"
+msgstr "Включено"
+
+#: qosify-luci.sh:2102
+msgid "Enabled — Not Running"
+msgstr "Включено — не запущено"
+
+#: qosify-luci.sh:2101
+msgid "Enabled — Not Shaping (check config)"
+msgstr "Включено — шейпинг не выполняется (проверьте конфигурацию)"
+
+#: qosify-luci.sh:1940
+msgid "Encapsulation overhead"
+msgstr "Накладные расходы инкапсуляции"
+
+#: qosify-luci.sh:4605
+msgid "Enter a section name."
+msgstr "Введите имя секции."
+
+#: qosify-luci.sh:4576
+msgid "Enter a single IPv4 address (qosify does not accept CIDR)."
+msgstr "Введите один IPv4-адрес (qosify не принимает CIDR)."
+
+#: qosify-luci.sh:4579
+msgid "Enter a single IPv6 address (qosify does not accept CIDR or a %zone suffix)."
+msgstr "Введите один IPv6-адрес (qosify не принимает CIDR или суффикс %zone)."
+
+#: qosify-luci.sh:4560
+msgid "Enter a value."
+msgstr "Введите значение."
+
+#: qosify-luci.sh:2168 qosify-luci.sh:2665
+msgid "Entries"
+msgstr "Записи"
+
+#: qosify-luci.sh:2482
+msgid "Entry added."
+msgstr "Запись добавлена."
+
+#: qosify-luci.sh:2490
+msgid "Entry removed."
+msgstr "Запись удалена."
+
+#: qosify-luci.sh:4185 qosify-luci.sh:4197 qosify-luci.sh:4386
+msgid "Error: %s"
+msgstr "Ошибка: %s"
+
+#: qosify-luci.sh:4065
+msgid "Error: invalid characters in bandwidth or options fields. Use letters, digits, spaces, dots, underscores and hyphens only."
+msgstr "Ошибка: недопустимые символы в полях пропускной способности или параметров. Используйте только буквы, цифры, пробелы, точки, подчёркивания и дефисы."
+
+#: qosify-luci.sh:4101
+msgid "Error: name must be a device or interface name"
+msgstr "Ошибка: имя должно быть именем устройства или интерфейса"
+
+#: qosify-luci.sh:4182
+msgid "Error: No valid config stanzas found."
+msgstr "Ошибка: не найдено допустимых секций конфигурации."
+
+#: qosify-luci.sh:4071
+msgid "Error: overhead must be a whole number of bytes from -64 to 256"
+msgstr "Ошибка: overhead должен быть целым числом байт от -64 до 256"
+
+#: qosify-luci.sh:4070
+msgid "Error: overhead_mpu must be a whole number of bytes from 0 to 256"
+msgstr "Ошибка: overhead_mpu должен быть целым числом байт от 0 до 256"
+
+#: qosify-luci.sh:4102
+msgid "Error: qosify drops a name longer than %d characters"
+msgstr "Ошибка: qosify отбрасывает имя длиннее %d символов"
+
+#: qosify-luci.sh:2168 qosify-luci.sh:2665
+msgid "File"
+msgstr "Файл"
+
+#: qosify-luci.sh:3058
+msgid "File / user"
+msgstr "Файл / пользователь"
+
+#: qosify-luci.sh:4162 qosify-luci.sh:4405
+msgid "File changed on disk"
+msgstr "Файл изменён на диске"
+
+#: qosify-luci.sh:1234
+msgid "File is not UTF-8 text"
+msgstr "Файл не является текстом в кодировке UTF-8"
+
+#: qosify-luci.sh:4168
+msgid "File not checked"
+msgstr "Файл не проверен"
+
+#: qosify-luci.sh:2782
+msgid "File too large (max 1MB)"
+msgstr "Файл слишком большой (макс. 1 МБ)"
+
+#: qosify-luci.sh:1219 qosify-luci.sh:1228
+msgid "File too large (max 47KB)"
+msgstr "Файл слишком большой (макс. 47 КБ)"
+
+#: qosify-luci.sh:1891
+msgid "Files"
+msgstr "Файлы"
+
+#: qosify-luci.sh:2134 qosify-luci.sh:6519
+msgid "files outside /etc/qosify"
+msgstr "файлы вне /etc/qosify"
+
+#: qosify-luci.sh:3094
+msgid "First %d of %d, scroll for more"
+msgstr "Первые %d из %d, прокрутите для просмотра остальных"
+
+#: qosify-luci.sh:2416
+msgid "fnmatch() pattern supporting * and ? as wildcard characters"
+msgstr "Шаблон fnmatch() с поддержкой * и ? как подстановочных символов"
+
+#: qosify-luci.sh:2165 qosify-luci.sh:2658
+msgid "Found (empty or invalid)"
+msgstr "Найден (пустой или некорректный)"
+
+#: qosify-luci.sh:2810
+msgid "From %s: %s."
+msgstr "Из %s: %s."
+
+#: qosify-luci.sh:1887
+msgid "get_stats did not answer"
+msgstr "Нет ответа на get_stats"
+
+#: qosify-luci.sh:3873
+msgid "get_stats did not answer."
+msgstr "get_stats не ответил."
+
+#: qosify-luci.sh:3576
+msgid "hit rate"
+msgstr "доля попаданий"
+
+#: qosify-luci.sh:3577
+msgid "Hit rate from 0 to 100%%, %s"
+msgstr "Доля попаданий от 0 до 100%%, %s"
+
+#: qosify-luci.sh:3576
+msgid "hit rate, %s entries"
+msgstr "доля попаданий, записей: %s"
+
+#: qosify-luci.sh:3058
+msgid "Hits / packets / bytes"
+msgstr "Попадания / пакеты / байты"
+
+#: qosify-luci.sh:1957
+msgid "Host isolation"
+msgstr "Изоляция хостов"
+
+#: qosify-luci.sh:1863 qosify-luci.sh:6525
+msgid "inactive"
+msgstr "неактивен"
+
+#: qosify-luci.sh:1865 qosify-luci.sh:6527
+msgid "Ingress"
+msgstr "Входящий трафик"
+
+#: qosify-luci.sh:2345
+msgid "ingress %s, egress %s"
+msgstr "входящий %s, исходящий %s"
+
+#: qosify-luci.sh:1334
+msgid "ingress and egress are both 0 — nothing is shaped"
+msgstr "ingress и egress равны 0 — шейпинг не выполняется"
+
+#: qosify-luci.sh:1967
+msgid "Ingress CAKE options"
+msgstr "Параметры CAKE для входящего трафика"
+
+#: qosify-luci.sh:1833 qosify-luci.sh:6516
+msgid "Init script"
+msgstr "Скрипт запуска"
+
+#: qosify-luci.sh:1947
+msgid "Interface"
+msgstr "Интерфейс"
+
+#: qosify-luci.sh:1861 qosify-luci.sh:6524
+msgid "Interface %s"
+msgstr "Интерфейс %s"
+
+#: qosify-luci.sh:2398 qosify-luci.sh:2414
+msgid "IPv4 address, e.g. 1.1.1.1"
+msgstr "IPv4-адрес, например 1.1.1.1"
+
+#: qosify-luci.sh:2398 qosify-luci.sh:2415
+msgid "IPv6 address, e.g. ff01::1"
+msgstr "IPv6-адрес, например ff01::1"
+
+#: qosify-luci.sh:3284
+msgid "last %d min"
+msgstr "за последние %d мин"
+
+#: qosify-luci.sh:3284
+msgid "last min"
+msgstr "за последнюю минуту"
+
+#: qosify-luci.sh:2989
+msgid "Last reload"
+msgstr "Последняя загрузка правил"
+
+#: qosify-luci.sh:2812 qosify-luci.sh:2821
+msgid "Left out of the restore: %s"
+msgstr "Пропущено при восстановлении: %s"
+
+#: qosify-luci.sh:1257
+msgid "Line %d is longer than 1023 characters — the rule loader reads fixed-size lines and would split it, comment included"
+msgstr "Строка %d длиннее 1023 символов — загрузчик правил читает строки фиксированного размера и разделит её, включая комментарий"
+
+#: qosify-luci.sh:817
+msgid "List of files with port/IP/host mappings"
+msgstr "Список файлов с сопоставлениями порт/IP/хост"
+
+#: qosify-luci.sh:1758
+msgid "Live"
+msgstr "Мониторинг"
+
+#: qosify-luci.sh:2460 qosify-luci.sh:3150
+msgid "Loading..."
+msgstr "Загрузка..."
+
+#: qosify-luci.sh:2564
+msgid "Maintenance"
+msgstr "Обслуживание"
+
+#: qosify-luci.sh:2648
+msgid "Make %s active"
+msgstr "Сделать %s активным"
+
+#: qosify-luci.sh:2648
+msgid "Make active"
+msgstr "Сделать активным"
+
+#: qosify-luci.sh:2431
+msgid "Make active on save"
+msgstr "Активировать при сохранении"
+
+#: qosify-luci.sh:1939
+msgid "Manual overhead"
+msgstr "Накладные расходы вручную"
+
+#: qosify-luci.sh:1839 qosify-luci.sh:3896
+msgid "Map entries"
+msgstr "Записи таблицы"
+
+#: qosify-luci.sh:2411
+msgid "Mapping file syntax"
+msgstr "Синтаксис файла сопоставлений"
+
+#: qosify-luci.sh:3991
+msgid "Mapping files reloaded."
+msgstr "Файлы сопоставлений перезагружены."
+
+#: qosify-luci.sh:2397 qosify-luci.sh:2402 qosify-luci.sh:2450 qosify-luci.sh:2511
+msgid "match"
+msgstr "match"
+
+#: qosify-luci.sh:1511
+msgid "Match not loaded by qosify on line %s — ports 1-%d, one IPv4/IPv6 address (no CIDR or %%zone), or dns:, dns_c:, dns_q: (a dns:/ regex cannot start with *, +, ? or {)"
+msgstr "qosify не загрузил правило в строке %s — допустимы порты 1-%d, один адрес IPv4/IPv6 (без CIDR и %%zone) или dns:, dns_c:, dns_q: (регулярное выражение dns:/ не может начинаться с *, +, ? или {)"
+
+#: qosify-luci.sh:824
+msgid "Maximum average packet length for marking a flow as priority"
+msgstr "Максимальная средняя длина пакета для пометки потока как приоритетного"
+
+#: qosify-luci.sh:2418
+msgid "Meant to match cname entries only; qosify up to 143d71d loads it like dns:..."
+msgstr "Предназначено для сопоставления только записей CNAME, но qosify до версии 143d71d загружает их так же, как dns:..."
+
+#: qosify-luci.sh:1963
+msgid "Minimum packet unit (MPU)"
+msgstr "Минимальная единица пакета (MPU)"
+
+#: qosify-luci.sh:2127 qosify-luci.sh:2165 qosify-luci.sh:2658 qosify-luci.sh:6516
+msgid "Missing"
+msgstr "Отсутствует"
+
+#: qosify-luci.sh:1315
+msgid "mode \"%s\" is not a CAKE diffserv mode — tc refuses the qdisc, so nothing is shaped although qosify reports the section active"
+msgstr "режим \"%s\" не является режимом diffserv CAKE — tc отклоняет qdisc, поэтому ничего не шейпится, хотя qosify считает раздел активным"
+
+#: qosify-luci.sh:2168 qosify-luci.sh:2665
+msgid "Modified"
+msgstr "Изменён"
+
+#: qosify-luci.sh:1966
+msgid "More"
+msgstr "Дополнительно"
+
+#: qosify-luci.sh:1510
+msgid "More than two fields on line %s — qosify reads the rest of the line as the DSCP value and skips it"
+msgstr "Больше двух полей в строке %s — qosify читает остаток строки как значение DSCP и пропускает её"
+
+#: qosify-luci.sh:1958
+msgid "Multiqueue CAKE"
+msgstr "CAKE с несколькими очередями"
+
+#: qosify-luci.sh:1326
+msgid "multiqueue is set, but this qosify.init does not pass it to qosify"
+msgstr "multiqueue включён, но этот qosify.init не передаёт его в qosify"
+
+#: qosify-luci.sh:2866
+msgid "Name"
+msgstr "Имя"
+
+#: qosify-luci.sh:1314
+msgid "name \"%s\" is dropped by qosify — it takes at most %d characters and no quote"
+msgstr "имя \"%s\" отбрасывается qosify — допускается не более %d символов и без кавычек"
+
+#: qosify-luci.sh:1313
+msgid "name is not set — qosify.init sends an empty device name and this section is never applied"
+msgstr "name не задан — qosify.init отправляет пустое имя устройства, и эта секция никогда не применяется"
+
+#: qosify-luci.sh:1956
+msgid "NAT awareness"
+msgstr "Учёт NAT"
+
+#: qosify-luci.sh:1330
+msgid "nat is not sent: qosify only emits nat/nonat inside the host_isolate branch. CAKE does accept flows plus nat — put nat in options to apply it"
+msgstr "nat не отправляется: qosify выдаёт nat/nonat только внутри ветки host_isolate. CAKE принимает flows вместе с nat — добавьте nat в параметры (options), чтобы применить его"
+
+#: qosify-luci.sh:1331
+msgid "nat only reaches %s — put it in options, or in both ingress_options and egress_options"
+msgstr "nat достигает только %s — поместите его в options или в оба параметра ingress_options и egress_options"
+
+#: qosify-luci.sh:1947
+msgid "Netdev to enable QoS on. Required."
+msgstr "Netdev, на котором включить QoS. Обязательно."
+
+#: qosify-luci.sh:830
+msgid "netifd interface (config interface) or netdev (config device) to enable QoS on"
+msgstr "Интерфейс netifd (config interface) или netdev (config device), на котором включить QoS"
+
+#: qosify-luci.sh:1947
+msgid "netifd interface to enable QoS on. Required."
+msgstr "Интерфейс netifd, на котором включить QoS. Обязательно."
+
+#: qosify-luci.sh:2539
+msgid "never"
+msgstr "никогда"
+
+#: qosify-luci.sh:1856 qosify-luci.sh:6457
+msgid "no"
+msgstr "нет"
+
+#: qosify-luci.sh:1336
+msgid "no bandwidth_down or bandwidth — ingress CAKE runs unlimited"
+msgstr "не задан bandwidth_down или bandwidth — входящий CAKE работает без ограничений"
+
+#: qosify-luci.sh:1335
+msgid "no bandwidth_up or bandwidth — egress CAKE runs unlimited"
+msgstr "не задан bandwidth_up или bandwidth — исходящий CAKE работает без ограничений"
+
+#: qosify-luci.sh:3342 qosify-luci.sh:3816
+msgid "No CAKE tin statistics."
+msgstr "Нет статистики tin CAKE."
+
+#: qosify-luci.sh:3363 qosify-luci.sh:3374 qosify-luci.sh:3790
+msgid "No class traffic yet."
+msgstr "По классам пока нет трафика."
+
+#: qosify-luci.sh:2343
+msgid "No classes defined in %s"
+msgstr "В %s не определены классы"
+
+#: qosify-luci.sh:2473 qosify-luci.sh:4561
+msgid "No classes defined. Add classes in the Config tab first."
+msgstr "Классы не определены. Сначала добавьте классы на вкладке «Конфигурация»."
+
+#: qosify-luci.sh:1887
+msgid "No counters yet"
+msgstr "Пока нет данных счётчиков"
+
+#: qosify-luci.sh:3919
+msgid "No DNS entries."
+msgstr "Нет записей DNS."
+
+#: qosify-luci.sh:3919
+msgid "No DNS traffic yet."
+msgstr "Пока нет DNS-трафика."
+
+#: qosify-luci.sh:1509
+msgid "No DSCP target on line %s — qosify skips single-field lines"
+msgstr "Нет цели DSCP в строке %s — qosify пропускает строки с одним полем"
+
+#: qosify-luci.sh:3798
+msgid "No DSCP traffic yet."
+msgstr "Трафика DSCP пока нет."
+
+#: qosify-luci.sh:2520
+msgid "No dynamic entries."
+msgstr "Нет динамических записей."
+
+#: qosify-luci.sh:3577
+msgid "No lookups, %s"
+msgstr "Нет запросов, %s"
+
+#: qosify-luci.sh:3816
+msgid "No output."
+msgstr "Нет вывода."
+
+#: qosify-luci.sh:3790
+msgid "No per-class counters."
+msgstr "Нет счётчиков по классам."
+
+#: qosify-luci.sh:2831
+msgid "No rules file in /etc/qosify is active. Use Make active to load one."
+msgstr "Нет активного файла правил в /etc/qosify. Нажмите «Сделать активным», чтобы загрузить файл."
+
+#: qosify-luci.sh:4347
+msgid "No rules files found in /etc/qosify."
+msgstr "В /etc/qosify нет файлов правил."
+
+#: qosify-luci.sh:4394
+msgid "No rules in this file"
+msgstr "В этом файле нет правил"
+
+#: qosify-luci.sh:4574
+msgid "No spaces or # allowed in patterns or addresses."
+msgstr "В шаблонах или адресах не допускаются пробелы и символ #."
+
+#: qosify-luci.sh:1243
+msgid "No valid UCI config stanzas"
+msgstr "Нет допустимых секций конфигурации UCI"
+
+#: qosify-luci.sh:2126 qosify-luci.sh:2134 qosify-luci.sh:6519 qosify-luci.sh:6521
+msgid "none"
+msgstr "нет"
+
+#: qosify-luci.sh:695
+msgid "Not a ZIP file."
+msgstr "Файл не является ZIP-архивом."
+
+#: qosify-luci.sh:2175 qosify-luci.sh:2662
+msgid "Not active"
+msgstr "Неактивен"
+
+#: qosify-luci.sh:2515
+msgid "Not listed: the rules cover too many ports for dump to answer."
+msgstr "Список недоступен: правила охватывают слишком много портов для ответа dump."
+
+#: qosify-luci.sh:2114 qosify-luci.sh:6513
+msgid "Not Running"
+msgstr "Не запущено"
+
+#: qosify-luci.sh:4073
+msgid "Note: bandwidth not set — CAKE will run unlimited on that direction."
+msgstr "Примечание: полоса пропускания не задана — CAKE будет работать без ограничений в этом направлении."
+
+#: qosify-luci.sh:3456 qosify-luci.sh:3478
+msgid "now"
+msgstr "сейчас"
+
+#: qosify-luci.sh:825
+msgid "Number of packets per second to trigger bulk flow detection"
+msgstr "Число пакетов в секунду для запуска обнаружения bulk-потока"
+
+#: qosify-luci.sh:866
+msgid "Only override the DSCP value if it is zero"
+msgstr "Переопределять значение DSCP только если оно равно нулю"
+
+#: qosify-luci.sh:1933
+msgid "Only sent with host isolation on — add nat to common CAKE options to force it"
+msgstr "Отправляется только при включённой изоляции хостов — добавьте nat в общие параметры CAKE, чтобы принудительно включить"
+
+#: qosify-luci.sh:2251
+msgid "Options"
+msgstr "Параметры"
+
+#: qosify-luci.sh:1959
+msgid "Overhead"
+msgstr "Накладные расходы"
+
+#: qosify-luci.sh:1333
+msgid "overhead and overhead_encap are ignored unless overhead_type is manual"
+msgstr "overhead и overhead_encap игнорируются, пока overhead_type не равен manual"
+
+#: qosify-luci.sh:1960
+msgid "Overhead preset"
+msgstr "Профиль накладных расходов"
+
+#: qosify-luci.sh:1322
+msgid "overhead_encap \"%s\" is not atm, noatm or ptm — tc refuses the qdisc"
+msgstr "overhead_encap \"%s\" не является atm, noatm или ptm — tc отклоняет qdisc"
+
+#: qosify-luci.sh:1319
+msgid "overhead_type \"%s\" is not one qosify.init knows, so no overhead is set"
+msgstr "qosify.init не поддерживает значение overhead_type «%s». Накладные расходы не учитываются."
+
+#: qosify-luci.sh:1325
+msgid "overhead_vlan \"%s\" is not 0, 1 or 2 — qosify.init adds no ether-vlan"
+msgstr "overhead_vlan \"%s\" не равен 0, 1 или 2 — qosify.init не добавляет ether-vlan"
+
+#: qosify-luci.sh:1753
+msgid "Overview"
+msgstr "Обзор"
+
+#: qosify-luci.sh:4164 qosify-luci.sh:4168 qosify-luci.sh:4407
+msgid "Overwrite"
+msgstr "Перезаписать"
+
+#: qosify-luci.sh:2572
+msgid "Overwrites the config and %s. Shaping is left disabled."
+msgstr "Заменяет конфигурацию и %s. Шейпинг останется отключённым."
+
+#: qosify-luci.sh:1885 qosify-luci.sh:3554 qosify-luci.sh:3772 qosify-luci.sh:3844 qosify-luci.sh:3892
+msgid "Packets"
+msgstr "Пакеты"
+
+#: qosify-luci.sh:1884
+msgid "packets by class"
+msgstr "пакеты по классам"
+
+#: qosify-luci.sh:3194
+msgid "Packets per class"
+msgstr "Пакеты по классам"
+
+#: qosify-luci.sh:3373
+msgid "packets/s"
+msgstr "пакетов/с"
+
+#: qosify-luci.sh:3058
+msgid "Pattern"
+msgstr "Шаблон"
+
+#: qosify-luci.sh:3188 qosify-luci.sh:3300
+msgid "Pause"
+msgstr "Пауза"
+
+#: qosify-luci.sh:3299
+msgid "Paused"
+msgstr "Приостановлено"
+
+#: qosify-luci.sh:3387
+msgid "Peak download, %d min"
+msgstr "Пик скачивания, %d мин"
+
+#: qosify-luci.sh:3387
+msgid "Peak upload, %d min"
+msgstr "Пик отправки, %d мин"
+
+#: qosify-luci.sh:2555
+msgid "Pick a file with Upload first"
+msgstr "Сначала выберите файл кнопкой «Загрузить»"
+
+#: qosify-luci.sh:4569
+msgid "Port must be 1-%d."
+msgstr "Порт должен быть в диапазоне 1-%d."
+
+#: qosify-luci.sh:4565 qosify-luci.sh:4568
+msgid "Port must be a number or a range (4500, 5060-5061)."
+msgstr "Порт должен быть числом или диапазоном (4500, 5060-5061)."
+
+#: qosify-luci.sh:2417
+msgid "POSIX.2 extended regular expression for matching hostnames. For every dns: form qosify reads the DNS replies on the shaped device and the lookups dnsmasq reports; names resolved over DoH or DoT past the router are not seen."
+msgstr "Расширенное регулярное выражение POSIX.2 для сопоставления имён хостов. Для всех форм dns: qosify читает ответы DNS на устройстве с включённым шейпингом и запросы, о которых сообщает dnsmasq. Имена, разрешённые через DoH или DoT в обход роутера, ему недоступны."
+
+#: qosify-luci.sh:1946
+msgid "QoS Enabled"
+msgstr "QoS включён"
+
+#: qosify-luci.sh:353 qosify-luci.sh:1745 qosify-luci.sh:6460
+msgid "QoSify"
+msgstr "QoSify"
+
+#: qosify-luci.sh:2090
+msgid "qosify did not appear on ubus, so its config was not applied — press Reload"
+msgstr "qosify не появился в ubus, поэтому его конфигурация не была применена — нажмите «Перезагрузить»"
+
+#: qosify-luci.sh:2065 qosify-luci.sh:4028
+msgid "qosify did not come up — check the system log"
+msgstr "qosify не запустился — проверьте системный журнал"
+
+#: qosify-luci.sh:1887
+msgid "qosify is not running"
+msgstr "qosify не запущен"
+
+#: qosify-luci.sh:2514 qosify-luci.sh:3303 qosify-luci.sh:3870 qosify-luci.sh:3966
+msgid "qosify is not running. Start from the Overview tab."
+msgstr "Qosify не запущен. Запустите его на вкладке «Обзор»."
+
+#: qosify-luci.sh:4035
+msgid "qosify is still running — leaving the qdiscs alone"
+msgstr "qosify всё ещё работает — не трогаю qdisc"
+
+#: qosify-luci.sh:2551
+msgid "qosify loads only the active rules file. %s cannot be deleted."
+msgstr "qosify загружает только активный файл правил. Файл %s удалить нельзя."
+
+#: qosify-luci.sh:3143
+msgid "qosify reports packets only per class."
+msgstr "qosify сообщает количество пакетов только по классам."
+
+#: qosify-luci.sh:2431
+msgid "qosify then loads only this file"
+msgstr "qosify будет загружать только этот файл"
+
+#: qosify-luci.sh:3981
+msgid "qosify-status returned no output."
+msgstr "qosify-status не вернул никаких данных."
+
+#: qosify-luci.sh:3194
+msgid "Queue delay and drops"
+msgstr "Задержка и отбрасывания в очереди"
+
+#: qosify-luci.sh:1950
+msgid "Queueing mode"
+msgstr "Режим очередей"
+
+#: qosify-luci.sh:2407
+msgid "Quick Add"
+msgstr "Быстрое добавление"
+
+#: qosify-luci.sh:2250
+msgid "Quick Add: %s"
+msgstr "Быстрое добавление: %s"
+
+#: qosify-luci.sh:1979
+msgid "Quick settings: %s"
+msgstr "Быстрые настройки: %s"
+
+#: qosify-luci.sh:4573
+msgid "Range start must not exceed end."
+msgstr "Начало диапазона не должно превышать конец."
+
+#: qosify-luci.sh:4006
+msgid "Re-checking devices..."
+msgstr "Перепроверка устройств..."
+
+#: qosify-luci.sh:1997
+msgid "Re-read the mapping files only"
+msgstr "Перечитать только файлы сопоставлений"
+
+#: qosify-luci.sh:3989
+msgid "Re-reading the mapping files..."
+msgstr "Перечитывание файлов сопоставлений..."
+
+#: qosify-luci.sh:1011 qosify-luci.sh:1237
+msgid "Read error"
+msgstr "Ошибка чтения"
+
+#: qosify-luci.sh:4349
+msgid "Reading %s…"
+msgstr "Чтение %s…"
+
+#: qosify-luci.sh:2882
+msgid "Reading and validating %s..."
+msgstr "Чтение и проверка %s..."
+
+#: qosify-luci.sh:2699
+msgid "Reading and validating files..."
+msgstr "Чтение и проверка файлов..."
+
+#: qosify-luci.sh:3980
+msgid "Reading tc output..."
+msgstr "Чтение вывода tc..."
+
+#: qosify-luci.sh:2253
+msgid "Reference"
+msgstr "Справка"
+
+#: qosify-luci.sh:1994
+msgid "Reload"
+msgstr "Перезагрузить"
+
+#: qosify-luci.sh:3994
+msgid "Reload failed: %s"
+msgstr "Перезагрузка не удалась: %s"
+
+#: qosify-luci.sh:1994
+msgid "Reload Rules"
+msgstr "Перезагрузить правила"
+
+#: qosify-luci.sh:2532
+msgid "Remove"
+msgstr "Удалить"
+
+#: qosify-luci.sh:2491
+msgid "Remove failed: %s"
+msgstr "Не удалось удалить: %s"
+
+#: qosify-luci.sh:2643
+msgid "Remove this file from the upload"
+msgstr "Исключить этот файл из загрузки"
+
+#: qosify-luci.sh:3814
+msgid "Requires write access."
+msgstr "Требуется доступ на запись."
+
+#: qosify-luci.sh:2573 qosify-luci.sh:4501
+msgid "Reset"
+msgstr "Сброс"
+
+#: qosify-luci.sh:3147 qosify-luci.sh:3585
+msgid "Reset counters"
+msgstr "Сбросить счётчики"
+
+#: qosify-luci.sh:3590 qosify-luci.sh:4537
+msgid "Reset failed: %s"
+msgstr "Ошибка сброса: %s"
+
+#: qosify-luci.sh:4499
+msgid "Reset to defaults"
+msgstr "Сбросить к значениям по умолчанию"
+
+#: qosify-luci.sh:4533
+msgid "Reset to defaults, applied."
+msgstr "Сброс к значениям по умолчанию выполнен."
+
+#: qosify-luci.sh:4537
+msgid "Reset to defaults, but qosify could not apply it: %s"
+msgstr "Настройки сброшены до значений по умолчанию, но qosify не смог применить их: %s"
+
+#: qosify-luci.sh:4510
+msgid "Resetting"
+msgstr "Сброс"
+
+#: qosify-luci.sh:1993
+msgid "Restart"
+msgstr "Перезапустить"
+
+#: qosify-luci.sh:2814
+msgid "Restore and apply"
+msgstr "Восстановить и применить"
+
+#: qosify-luci.sh:2802 qosify-luci.sh:2825
+msgid "Restore failed: %s"
+msgstr "Не удалось восстановить: %s"
+
+#: qosify-luci.sh:2809
+msgid "Restore from .zip"
+msgstr "Восстановить из .zip"
+
+#: qosify-luci.sh:2776
+msgid "Restore from .zip…"
+msgstr "Восстановить из .zip…"
+
+#: qosify-luci.sh:2817
+msgid "Restoring"
+msgstr "Восстановление"
+
+#: qosify-luci.sh:4510
+msgid "Restoring defaults..."
+msgstr "Восстановление значений по умолчанию..."
+
+#: qosify-luci.sh:3300
+msgid "Resume"
+msgstr "Возобновить"
+
+#: qosify-luci.sh:4354
+msgid "Retry"
+msgstr "Повторить"
+
+#: qosify-luci.sh:2388 qosify-luci.sh:4480 qosify-luci.sh:4490
+msgid "Revert"
+msgstr "Отменить изменения"
+
+#: qosify-luci.sh:4480 qosify-luci.sh:4490
+msgid "Revert changes"
+msgstr "Отмена изменений"
+
+#: qosify-luci.sh:2119
+msgid "rpcd is not answering for qosify — check the ACL in /usr/share/rpcd/acl.d and restart rpcd"
+msgstr "rpcd не отвечает за qosify — проверьте ACL в /usr/share/rpcd/acl.d и перезапустите rpcd"
+
+#: qosify-luci.sh:2064 qosify-luci.sh:2514 qosify-luci.sh:3304 qosify-luci.sh:3869 qosify-luci.sh:3965 qosify-luci.sh:4027 qosify-luci.sh:4034
+msgid "rpcd is not answering for qosify, so the service state is unknown."
+msgstr "rpcd не отвечает за qosify, поэтому состояние службы неизвестно."
+
+#: qosify-luci.sh:1755 qosify-luci.sh:1835 qosify-luci.sh:6518
+msgid "Rules"
+msgstr "Правила"
+
+#: qosify-luci.sh:2430
+msgid "Rules editor"
+msgstr "Редактор правил"
+
+#: qosify-luci.sh:2425
+msgid "Rules file"
+msgstr "Файл правил"
+
+#: qosify-luci.sh:1837 qosify-luci.sh:6520
+msgid "Rules files"
+msgstr "Файлы правил"
+
+#: qosify-luci.sh:4425
+msgid "Rules in %s saved"
+msgstr "Правила в %s сохранены"
+
+#: qosify-luci.sh:2112 qosify-luci.sh:6512
+msgid "Running & Shaping"
+msgstr "Работает и выполняет шейпинг"
+
+#: qosify-luci.sh:2113 qosify-luci.sh:6513
+msgid "Running — Not Shaping"
+msgstr "Работает — шейпинг не выполняется"
+
+#: qosify-luci.sh:2111 qosify-luci.sh:6512
+msgid "Running — Shaping Unknown"
+msgstr "Работает — шейпинг неизвестен"
+
+#: qosify-luci.sh:2419
+msgid "Same as dns:... (accepted by qosify, but not in its README)"
+msgstr "То же, что dns:... (поддерживается qosify, хотя не описано в его README)"
+
+#: qosify-luci.sh:1868
+msgid "Same device as %s: when either one goes down or is removed, qosify stops shaping %s until a restart."
+msgstr "То же устройство, что у %s: при отключении или удалении любого из них qosify прекратит шейпинг %s до перезапуска."
+
+#: qosify-luci.sh:1982 qosify-luci.sh:2389 qosify-luci.sh:4395
+msgid "Save & Apply"
+msgstr "Сохранить и применить"
+
+#: qosify-luci.sh:4150 qosify-luci.sh:4225
+msgid "Save failed: %s"
+msgstr "Ошибка сохранения: %s"
+
+#: qosify-luci.sh:2864
+msgid "Saved in /etc/qosify as NN-name.conf. Files load in number order, after %s."
+msgstr "Сохраняется в /etc/qosify под именем NN-name.conf. Файлы загружаются в порядке номеров после %s."
+
+#: qosify-luci.sh:2582 qosify-luci.sh:4107 qosify-luci.sh:4118 qosify-luci.sh:4199 qosify-luci.sh:4410
+msgid "Saving"
+msgstr "Сохранение"
+
+#: qosify-luci.sh:4107 qosify-luci.sh:4118
+msgid "Saving settings and applying..."
+msgstr "Сохранение настроек и применение..."
+
+#: qosify-luci.sh:4612
+msgid "Section %s already exists."
+msgstr "Секция %s уже существует."
+
+#: qosify-luci.sh:2188
+msgid "section name"
+msgstr "имя секции"
+
+#: qosify-luci.sh:2245
+msgid "Section name is the class name that rules and dscp_* values refer to. qosify.init reads config alias the same way as config class."
+msgstr "Имя секции — это имя класса, на которое ссылаются правила и значения dscp_*. qosify.init читает config alias так же, как config class."
+
+#: qosify-luci.sh:2186
+msgid "section type"
+msgstr "тип секции"
+
+#: qosify-luci.sh:4023
+msgid "Sending %s to qosify..."
+msgstr "Отправка %s в qosify..."
+
+#: qosify-luci.sh:1940
+msgid "Sent to CAKE as atm, noatm or ptm."
+msgstr "Передаётся в CAKE как atm, noatm или ptm."
+
+#: qosify-luci.sh:1964
+msgid "Sent to CAKE as ether-vlan, once per tag."
+msgstr "Передаётся в CAKE как ether-vlan, по одному разу на тег."
+
+#: qosify-luci.sh:1963
+msgid "Sent to CAKE as mpu, in bytes."
+msgstr "Передаётся в CAKE как mpu, в байтах."
+
+#: qosify-luci.sh:1939
+msgid "Sent to CAKE as overhead, in bytes."
+msgstr "Передаётся в CAKE как overhead, в байтах."
+
+#: qosify-luci.sh:1829 qosify-luci.sh:6511
+msgid "Service"
+msgstr "Служба"
+
+#: qosify-luci.sh:4045
+msgid "Service action failed: %s"
+msgstr "Действие со службой не удалось: %s"
+
+#: qosify-luci.sh:4137
+msgid "Settings saved"
+msgstr "Настройки сохранены"
+
+#: qosify-luci.sh:1838 qosify-luci.sh:1952 qosify-luci.sh:6521
+msgid "Shaping"
+msgstr "Шейпинг"
+
+#: qosify-luci.sh:1885 qosify-luci.sh:3554
+msgid "Share"
+msgstr "Доля"
+
+#: qosify-luci.sh:3196
+msgid "Share by class"
+msgstr "Доля по классам"
+
+#: qosify-luci.sh:3196
+msgid "Share by tin and class"
+msgstr "Доля по очередям и классам"
+
+#: qosify-luci.sh:1269
+msgid "Share of bytes"
+msgstr "Доля байтов"
+
+#: qosify-luci.sh:1269
+msgid "Share of packets"
+msgstr "Доля пакетов"
+
+#: qosify-luci.sh:3077
+msgid "Show all"
+msgstr "Показать все"
+
+#: qosify-luci.sh:3077
+msgid "Show top %d"
+msgstr "Показать первые %d"
+
+#: qosify-luci.sh:3362
+msgid "since start"
+msgstr "с момента запуска"
+
+#: qosify-luci.sh:2168 qosify-luci.sh:2665
+msgid "Size"
+msgstr "Размер"
+
+#: qosify-luci.sh:2990
+msgid "size %d, hits %d, misses %d"
+msgstr "записей — %d, попаданий — %d, промахов — %d"
+
+#: qosify-luci.sh:831
+msgid "Skip this section"
+msgstr "Пропустить эту секцию"
+
+#: qosify-luci.sh:2865
+msgid "Slot"
+msgstr "Слот"
+
+#: qosify-luci.sh:1993
+msgid "Start"
+msgstr "Запустить"
+
+#: qosify-luci.sh:2566
+msgid "Starts shaping on new devices and stops it on missing ones."
+msgstr "Запускает шейпинг на новых устройствах и останавливает на отсутствующих."
+
+#: qosify-luci.sh:1863 qosify-luci.sh:6525
+msgid "State"
+msgstr "Состояние"
+
+#: qosify-luci.sh:1756 qosify-luci.sh:1830 qosify-luci.sh:2168 qosify-luci.sh:2665 qosify-luci.sh:6512
+msgid "Status"
+msgstr "Статус"
+
+#: qosify-luci.sh:2099
+msgid "Status Unknown"
+msgstr "Состояние неизвестно"
+
+#: qosify-luci.sh:1995
+msgid "Stop"
+msgstr "Остановить"
+
+#: qosify-luci.sh:2582
+msgid "Switching the active rule set and reloading qosify..."
+msgstr "Переключение активного набора правил и перезагрузка qosify..."
+
+#: qosify-luci.sh:2412
+msgid "TCP single port, or range from <port> to <endport>"
+msgstr "Один порт TCP или диапазон от <port> до <endport>"
+
+#: qosify-luci.sh:651 qosify-luci.sh:655 qosify-luci.sh:677
+msgid "The backup is too large for ZIP."
+msgstr "Резервная копия слишком велика для ZIP."
+
+#: qosify-luci.sh:4179
+msgid "The config is empty, so nothing was saved. To stop shaping, use Stop or untick QoS Enabled on Overview; Reset on Advanced brings back the defaults."
+msgstr "Конфигурация пуста, поэтому изменения не сохранены. Чтобы остановить шейпинг, нажмите «Остановить» или снимите флажок включения QoS на вкладке «Обзор». Кнопка сброса на вкладке «Дополнительно» восстановит значения по умолчанию."
+
+#: qosify-luci.sh:3979
+msgid "The detailed tc output needs write access to this page."
+msgstr "Подробный вывод tc требует доступа на запись к этой странице."
+
+#: qosify-luci.sh:2940
+msgid "The file name %s cannot be stored safely in ZIP."
+msgstr "Имя файла %s нельзя безопасно сохранить в ZIP."
+
+#: qosify-luci.sh:2535
+msgid "The first %d entries are shown."
+msgstr "Показаны первые %d записей."
+
+#: qosify-luci.sh:3197
+msgid "The graphs fill in while this tab is open. Nothing is stored on the router."
+msgstr "Графики заполняются, пока открыта эта вкладка. Данные на роутере не сохраняются."
+
+#: qosify-luci.sh:1740
+msgid "The qosify UCI configuration could not be loaded — class and interface lists may be incomplete."
+msgstr "Не удалось загрузить конфигурацию UCI qosify — списки классов и интерфейсов могут быть неполными."
+
+#: qosify-luci.sh:2955
+msgid "The rules file list changed. Try downloading again."
+msgstr "Список файлов правил изменился. Повторите скачивание."
+
+#: qosify-luci.sh:1004 qosify-luci.sh:4346
+msgid "The rules file list could not be read."
+msgstr "Не удалось получить список файлов правил."
+
+#: qosify-luci.sh:3305
+msgid "The tin graphs need write access to read the CAKE counters."
+msgstr "Для графиков очередей требуется доступ на запись, чтобы считывать счётчики CAKE."
+
+#: qosify-luci.sh:700 qosify-luci.sh:711 qosify-luci.sh:713
+msgid "The ZIP file is damaged."
+msgstr "ZIP-архив повреждён."
+
+#: qosify-luci.sh:698
+msgid "The ZIP holds more than %d files."
+msgstr "ZIP-архив содержит более %d файлов."
+
+#: qosify-luci.sh:2799
+msgid "The ZIP holds no qosify config or rules files."
+msgstr "В ZIP-архиве нет файлов конфигурации или правил qosify."
+
+#: qosify-luci.sh:2694
+msgid "These files on the router are replaced and qosify is reloaded. Download a copy first if you need one."
+msgstr "Эти файлы на роутере будут заменены, а qosify перезагружен. Скачайте их заранее, если нужна копия."
+
+#: qosify-luci.sh:2811
+msgid "These files on the router are replaced and qosify is reloaded. Other rules files are kept. Download a copy first if you need one."
+msgstr "Эти файлы на роутере будут заменены, а qosify перезагружен. Остальные файлы правил сохранятся. Скачайте их заранее, если нужна копия."
+
+#: qosify-luci.sh:729
+msgid "This browser cannot unpack compressed ZIP files. Use the app's own backup."
+msgstr "Этот браузер не умеет распаковывать сжатые ZIP-архивы. Используйте резервную копию, созданную в приложении."
+
+#: qosify-luci.sh:3192
+msgid "Throughput by tin"
+msgstr "Пропускная способность по очередям"
+
+#: qosify-luci.sh:826
+msgid "Time below bulk_trigger_pps threshold until a bulk flow mark is removed"
+msgstr "Время ниже порога bulk_trigger_pps до снятия метки bulk-потока"
+
+#: qosify-luci.sh:2454 qosify-luci.sh:2511
+msgid "timeout"
+msgstr "таймаут"
+
+#: qosify-luci.sh:3059
+msgid "Timeout"
+msgstr "Таймаут"
+
+#: qosify-luci.sh:2472
+msgid "timeout must be 1 to %d seconds, or -1 for never."
+msgstr "timeout должен быть от 1 до %d секунд или -1 для неограниченного времени."
+
+#: qosify-luci.sh:3514 qosify-luci.sh:3844
+msgid "Tin"
+msgstr "Очередь"
+
+#: qosify-luci.sh:3554
+msgid "Tin / class"
+msgstr "Очередь / класс"
+
+#: qosify-luci.sh:3093
+msgid "Top %d of %d"
+msgstr "Первые %d из %d"
+
+#: qosify-luci.sh:3782 qosify-luci.sh:3847
+msgid "Total"
+msgstr "Всего"
+
+#: qosify-luci.sh:3886
+msgid "Total traffic"
+msgstr "Общий трафик"
+
+#: qosify-luci.sh:3818
+msgid "Traffic by CAKE Tin"
+msgstr "Трафик по tin CAKE"
+
+#: qosify-luci.sh:3142
+msgid "Traffic by Class"
+msgstr "Трафик по классам"
+
+#: qosify-luci.sh:3149
+msgid "Traffic by DSCP"
+msgstr "Трафик по DSCP"
+
+#: qosify-luci.sh:3194
+msgid "Traffic by tin"
+msgstr "Трафик по очередям"
+
+#: qosify-luci.sh:1746
+msgid "Traffic shaping and DSCP classification via qosify"
+msgstr "Шейпинг трафика и классификация DSCP с помощью qosify"
+
+#: qosify-luci.sh:2511
+msgid "type"
+msgstr "тип"
+
+#: qosify-luci.sh:2413
+msgid "UDP single port, or range from <port> to <endport>"
+msgstr "Один порт UDP или диапазон от <port> до <endport>"
+
+#: qosify-luci.sh:2108 qosify-luci.sh:2110 qosify-luci.sh:2133 qosify-luci.sh:2153 qosify-luci.sh:2165 qosify-luci.sh:2175 qosify-luci.sh:2658 qosify-luci.sh:2662 qosify-luci.sh:6445
+msgid "Unknown"
+msgstr "Неизвестно"
+
+#: qosify-luci.sh:1514
+msgid "Unknown class/DSCP target: %s"
+msgstr "Неизвестный класс/цель DSCP: %s"
+
+#: qosify-luci.sh:1856 qosify-luci.sh:6457
+msgid "unlimited"
+msgstr "без ограничений"
+
+#: qosify-luci.sh:2695 qosify-luci.sh:2813
+msgid "Unsaved changes to a file in the Rules editor are discarded."
+msgstr "Несохранённые изменения файла в редакторе правил будут потеряны."
+
+#: qosify-luci.sh:4360
+msgid "Unsaved draft for %s."
+msgstr "Есть несохранённые изменения в %s."
+
+#: qosify-luci.sh:4751
+msgid "Unsaved quick settings were replaced with the saved config."
+msgstr "Несохранённые быстрые настройки заменены сохранённой конфигурацией."
+
+#: qosify-luci.sh:1946
+msgid "Untick to skip this interface. qosify won't shape it."
+msgstr "Снимите флажок, чтобы пропустить этот интерфейс. qosify не будет выполнять на нём шейпинг."
+
+#: qosify-luci.sh:3299
+msgid "Updating every %d seconds"
+msgstr "Обновление каждые %d с"
+
+#: qosify-luci.sh:832
+msgid "Uplink bandwidth (same format as tc)"
+msgstr "Полоса пропускания восходящего канала (тот же формат, что и в tc)"
+
+#: qosify-luci.sh:1948
+msgid "Uplink bandwidth, same format as tc. Set just below line speed."
+msgstr "Полоса пропускания восходящего канала, тот же формат, что и в tc. Установите чуть ниже скорости линии."
+
+#: qosify-luci.sh:2651 qosify-luci.sh:2874 qosify-luci.sh:3183
+msgid "Upload"
+msgstr "Загрузить"
+
+#: qosify-luci.sh:2555 qosify-luci.sh:2675
+msgid "Upload & Apply"
+msgstr "Загрузить и применить"
+
+#: qosify-luci.sh:2675
+msgid "Upload & Apply (%d)"
+msgstr "Загрузить и применить (%d)"
+
+#: qosify-luci.sh:3839
+msgid "Upload (egress)"
+msgstr "Отдача (egress)"
+
+#: qosify-luci.sh:2696
+msgid "Upload and apply"
+msgstr "Загрузить и применить"
+
+#: qosify-luci.sh:1948
+msgid "Upload bandwidth"
+msgstr "Скорость отдачи"
+
+#: qosify-luci.sh:2715 qosify-luci.sh:2905
+msgid "Upload failed: %s"
+msgstr "Загрузка не удалась: %s"
+
+#: qosify-luci.sh:2692
+msgid "Upload files"
+msgstr "Загрузить файлы"
+
+#: qosify-luci.sh:2863
+msgid "Upload new rules file"
+msgstr "Загрузить новый файл правил"
+
+#: qosify-luci.sh:2855
+msgid "Upload new rules file…"
+msgstr "Загрузить новый файл правил…"
+
+#: qosify-luci.sh:3386
+msgid "Upload now"
+msgstr "Отправка сейчас"
+
+#: qosify-luci.sh:2651
+msgid "Upload over %s"
+msgstr "Загрузить вместо %s"
+
+#: qosify-luci.sh:1954
+msgid "Upload shaping"
+msgstr "Шейпинг отдачи"
+
+#: qosify-luci.sh:3888
+msgid "Uploaded"
+msgstr "Отправлено"
+
+#: qosify-luci.sh:2699 qosify-luci.sh:2882
+msgid "Uploading"
+msgstr "Загрузка"
+
+#: qosify-luci.sh:1831 qosify-luci.sh:6514
+msgid "Uptime"
+msgstr "Время работы"
+
+#: qosify-luci.sh:841
+msgid "Use cake_mq instead of cake on devices with more than one queue"
+msgstr "Использовать cake_mq вместо cake на устройствах с более чем одной очередью"
+
+#: qosify-luci.sh:2871
+msgid "Use only letters, digits, space and . _ + - in the name."
+msgstr "Используйте в имени только латинские буквы, цифры, пробел и символы . _ + -."
+
+#: qosify-luci.sh:2165 qosify-luci.sh:2658
+msgid "Valid"
+msgstr "Действителен"
+
+#: qosify-luci.sh:2402 qosify-luci.sh:2451
+msgid "value"
+msgstr "значение"
+
+#: qosify-luci.sh:1964
+msgid "VLAN tags"
+msgstr "Теги VLAN"
+
+#: qosify-luci.sh:4253
+msgid "Warning: %s but qosify is not shaping traffic — check the Status tab."
+msgstr "Предупреждение: %s, но qosify не выполняет шейпинг трафика — проверьте вкладку «Состояние»."
+
+#: qosify-luci.sh:3989 qosify-luci.sh:4006 qosify-luci.sh:4023
+msgid "Working"
+msgstr "Работает"
+
+#: qosify-luci.sh:3388
+msgid "Worst queue delay"
+msgstr "Макс. задержка в очереди"
+
+#: qosify-luci.sh:4199
+msgid "Writing config and reloading qosify..."
+msgstr "Запись конфигурации и перезагрузка qosify..."
+
+#: qosify-luci.sh:2817
+msgid "Writing files and reloading qosify..."
+msgstr "Запись файлов и перезагрузка qosify..."
+
+#: qosify-luci.sh:4410
+msgid "Writing rules and reloading qosify..."
+msgstr "Запись правил и перезагрузка qosify..."
+
+#: qosify-luci.sh:1856 qosify-luci.sh:6457
+msgid "yes"
+msgstr "да"
+
+#: qosify-luci.sh:1787
+msgid "You have read-only access to this page, so editing and service control are disabled."
+msgstr "У вас доступ к этой странице только для чтения, поэтому редактирование и управление службой отключены."
+
+#: qosify-luci.sh:3585
+msgid "Zero qosify's own counters (get_stats)? The CAKE tin counters belong to tc and are kept."
+msgstr "Обнулить собственные счётчики qosify (get_stats)? Счётчики CAKE tin принадлежат tc и сохраняются."
+
+#: qosify-luci.sh:2642
+msgid "→ %s"
+msgstr "→ %s"

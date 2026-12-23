@@ -2985,9 +2985,9 @@ return view.extend({
 	// sends none of these, so there is none.
 	infoNodes:function(st){
 		var out=[];
-		function add(k,v){out.push(out.length?' · ':'',E('code',{},k),' '+v);}
-		if(st.last_reload_time)add('last_reload_time',fmtMtime(st.last_reload_time));
-		if(st.dns_cache)add('dns_cache','size %d, hits %d, misses %d'.format(st.dns_cache.size||0,st.dns_cache.hits||0,st.dns_cache.misses||0));
+		function add(k,v){out.push(out.length?' · ':'',E('strong',{},tx(k)),': '+v);}
+		if(st.last_reload_time)add(_('Last reload'),fmtMtime(st.last_reload_time));
+		if(st.dns_cache)add(_('DNS cache'),_('size %d, hits %d, misses %d').format(st.dns_cache.size||0,st.dns_cache.hits||0,st.dns_cache.misses||0));
 		return out.length?E('p',{'class':'qos-cn-info'},out):null;
 	},
 

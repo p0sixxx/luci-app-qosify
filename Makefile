@@ -9,6 +9,7 @@ PKG_RELEASE:=1
 PKG_MAINTAINER:=Ash Clarke <clarkeaj@hotmail.co.uk>
 PKG_LICENSE:=MIT
 PKG_LICENSE_FILES:=LICENSE
+PKG_BUILD_DEPENDS:=luci-base/host
 
 include $(INCLUDE_DIR)/package.mk
 
@@ -24,6 +25,15 @@ endef
 define Package/luci-app-qosify/description
   Web UI for the qosify CAKE/eBPF traffic shaping daemon.
   Config files are owned by the qosify package.
+endef
+
+define Package/luci-i18n-qosify-ru
+  SECTION:=luci
+  CATEGORY:=LuCI
+  SUBMENU:=Translations
+  TITLE:=Russian translation for luci-app-qosify
+  DEPENDS:=+luci-app-qosify
+  PKGARCH:=all
 endef
 
 define Build/Prepare
@@ -76,6 +86,13 @@ define Package/luci-app-qosify/install
 	echo /etc/qosify > $(1)/lib/upgrade/keep.d/luci-app-qosify
 endef
 
+define Package/luci-i18n-qosify-ru/install
+	$(INSTALL_DIR) $(1)/usr/lib/lua/luci/i18n $(1)/etc/uci-defaults
+	po2lmo ./po/ru/qosify.po $(1)/usr/lib/lua/luci/i18n/qosify.ru.lmo
+	echo "uci set luci.languages.ru='Русский (Russian)'; uci commit luci" \
+		> $(1)/etc/uci-defaults/luci-i18n-qosify-ru
+endef
+
 define Package/luci-app-qosify/postinst
 #!/bin/sh
 [ -n "$${IPKG_INSTROOT}" ] || {
@@ -114,3 +131,4 @@ exit 0
 endef
 
 $(eval $(call BuildPackage,luci-app-qosify))
+$(eval $(call BuildPackage,luci-i18n-qosify-ru))

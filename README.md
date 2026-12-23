@@ -388,9 +388,53 @@ exit 0
 This README used to put it in `files/root/`. Move it if you did that: sysupgrade restores the old
 `/root/qosify-luci.sh` over the one in the new image, so the app never gets updated.
 
-**SDK / buildroot:** put this repo at `package/luci-app-qosify/` and run
-`make package/luci-app-qosify/compile`. The `Makefile` builds the package from the installer and
-takes its version from `VERSION=`.
+### Build with the OpenWrt SDK
+
+Use the SDK for the router's target and release. Use the 25.12.7 SDK for APKs and the
+24.10.8 SDK for IPKs. In each SDK's root directory, place this checkout at
+`package/luci-app-qosify/`, then run:
+
+```sh
+./scripts/feeds update -a
+./scripts/feeds install -p base qosify
+./scripts/feeds install -p luci luci-base
+make menuconfig
+# Set luci-app-qosify and luci-i18n-qosify-ru to M in the LuCI menu.
+make package/luci-app-qosify/compile V=s
+find bin/packages -type f \( -name 'luci-app-qosify*.apk' -o -name 'luci-i18n-qosify-ru*.apk' \
+  -o -name 'luci-app-qosify*.ipk' -o -name 'luci-i18n-qosify-ru*.ipk' \)
+```
+
+The build extracts the app from `qosify-luci.sh` and uses LuCI's `po2lmo` to compile
+`po/ru/qosify.po` for the separate translation package.
+
+### Install the SDK packages
+
+Copy the two packages to `/tmp` on the router. On 25.12, use:
+
+```sh
+cd /tmp
+apk update
+apk add --allow-untrusted ./luci-app-qosify-*.apk ./luci-i18n-qosify-ru-*.apk
+```
+
+For 24.10, use:
+
+```sh
+cd /tmp
+opkg update
+opkg install ./luci-app-qosify_*.ipk ./luci-i18n-qosify-ru_*.ipk
+```
+
+Select **Русский** under **System → System → Language and Style** and refresh LuCI.
+Install only the app package if you do not need Russian.
+
+### Switch a 25.12 script installation to Russian
+
+Use the installer's standard `migrate` command with the configured package feed to
+switch to a package-managed installation while preserving the configuration.
+Then install the two local APK files using the commands above and select **Русский**
+in LuCI. Sign in again if LuCI still uses the permissions from before migration.
 
 ## OpenWrt package
 
@@ -399,8 +443,9 @@ master and ships in snapshots. Master is installer 3.2.11 file for file, apart f
 installer's `?v=<VERSION>` stylesheet suffix. It is not in the 24.10 or 25.12 release branches.
 Merged PRs: #8833, #9019, #9054, #9067, #9082, #9131, #9164, #9190.
 
-Translations are done on Weblate and ship as
-`luci-i18n-qosify-*` packages from the in-tree build; the installer is English only.
+The upstream LuCI translations are maintained on Weblate. This personal branch also
+builds an updated Russian catalog in the optional `luci-i18n-qosify-ru` package for
+standalone SDK installations. The shell installer alone installs English.
 
 ## Files
 
@@ -415,6 +460,7 @@ Translations are done on Weblate and ship as
 | `/usr/share/luci/menu.d/luci-app-qosify.json` | Menu entry |
 | `/usr/share/rpcd/acl.d/luci-app-qosify.json` | Access rights |
 | `/usr/share/rpcd/ucode/qosify-files` | Config file RPC |
+| `/usr/lib/lua/luci/i18n/qosify.ru.lmo` | Russian catalog from the optional language package |
 | `/usr/share/qosify-luci/` | Default configs and the cleanup helper |
 | `/lib/upgrade/keep.d/luci-app-qosify` | Sysupgrade keep list (the package lists only `/etc/qosify`) |
 
